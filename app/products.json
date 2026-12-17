@@ -1,0 +1,198 @@
+[
+  {
+    "id": "florucci-blusher-contour-palette",
+    "name": "Flórucci Blusher & Contour Palette",
+    "category": "face-care",
+    "photos": [
+      "/assets/catalogue/florucci-blusher-contour-palette-1.webp"
+    ],
+    "featured": true
+  },
+  {
+    "id": "florucci-long-wear-lipstick",
+    "name": "Flórucci Long-Wear Lipstick",
+    "category": "lip-care",
+    "photos": [
+      "/assets/catalogue/florucci-long-wear-lipstick-1.webp"
+    ],
+    "featured": true
+  },
+  {
+    "id": "siraj-lavish-elegance-brush-set",
+    "name": "Siraj Makeup Lavish Elegance 15-Piece Brush Set",
+    "category": "makeup-tools",
+    "photos": [
+      "/assets/catalogue/siraj-lavish-elegance-brush-set-1.webp"
+    ],
+    "featured": true
+  },
+  {
+    "id": "future-makeup-pro-matte-filter-concealer",
+    "name": "Future Makeup Pro Matte Filter Concealer",
+    "category": "face-care",
+    "photos": [
+      "/assets/catalogue/future-makeup-pro-matte-filter-concealer-1.webp"
+    ],
+    "featured": true
+  },
+  {
+    "id": "florucci-lip-gloss",
+    "name": "Flórucci Lip Gloss",
+    "category": "lip-care",
+    "photos": [
+      "/assets/catalogue/florucci-lip-gloss-1.webp"
+    ],
+    "featured": true
+  },
+  {
+    "id": "pwp-hyalu-collagen-serum",
+    "name": "PWP Hyalu Collagen Serum",
+    "category": "face-care",
+    "photos": [
+      "/assets/catalogue/pwp-hyalu-collagen-serum-1.webp",
+      "/assets/catalogue/pwp-hyalu-collagen-serum-2.webp"
+    ],
+    "featured": true
+  },
+  {
+    "id": "florucci-lip-liner-pencil",
+    "name": "Flórucci Lip Liner Pencil",
+    "category": "lip-care",
+    "photos": [
+      "/assets/catalogue/florucci-lip-liner-pencil-1.webp",
+      "/assets/catalogue/florucci-lip-liner-pencil-2.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "florucci-cleansing-wipes",
+    "name": "Flórucci Makeup Remover Cleansing Wipes",
+    "category": "face-care",
+    "photos": [
+      "/assets/catalogue/florucci-cleansing-wipes-1.webp",
+      "/assets/catalogue/florucci-cleansing-wipes-2.webp",
+      "/assets/catalogue/florucci-cleansing-wipes-3.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "character-glow-kit",
+    "name": "Character Glow Kit",
+    "category": "face-care",
+    "photos": [
+      "/assets/catalogue/character-glow-kit-1.webp",
+      "/assets/catalogue/character-glow-kit-2.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "future-makeup-pro-matte-filter-lip-paint",
+    "name": "Future Makeup Pro Matte Filter Lip Paint",
+    "category": "lip-care",
+    "photos": [
+      "/assets/catalogue/future-makeup-pro-matte-filter-lip-paint-1.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "character-studio-focus-foundation",
+    "name": "Character Studio Focus Liquid Foundation",
+    "category": "face-care",
+    "photos": [
+      "/assets/catalogue/character-studio-focus-foundation-1.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "florucci-liquid-lipstick",
+    "name": "Flórucci Liquid Lipstick",
+    "category": "lip-care",
+    "photos": [
+      "/assets/catalogue/florucci-liquid-lipstick-1.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "siraj-spa-gel-socks",
+    "name": "Siraj Makeup Spa Gel Socks",
+    "category": "body-care",
+    "photos": [
+      "/assets/catalogue/siraj-spa-gel-socks-1.webp",
+      "/assets/catalogue/siraj-spa-gel-socks-2.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "florucci-nail-polish",
+    "name": "Flórucci Nail Polish",
+    "category": "body-care",
+    "photos": [
+      "/assets/catalogue/florucci-nail-polish-1.webp",
+      "/assets/catalogue/florucci-nail-polish-2.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "energy-no-lye-hair-relaxer",
+    "name": "Energy No-Lye Hair Relaxer",
+    "category": "hair-care",
+    "photos": [
+      "/assets/catalogue/energy-no-lye-hair-relaxer-1.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "energy-hold-hair-spray",
+    "name": "Energy Hold Hair Spray",
+    "category": "hair-care",
+    "photos": [
+      "/assets/catalogue/energy-hold-hair-spray-1.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "character-lip-pencils",
+    "name": "Character Lip Pencils",
+    "category": "lip-care",
+    "photos": [
+      "/assets/catalogue/character-lip-pencils-1.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "future-makeup-luminous-glow",
+    "name": "Future Makeup Luminous Glow",
+    "category": "face-care",
+    "photos": [
+      "/assets/catalogue/future-makeup-luminous-glow-1.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "character-micro-silk-compact-powder",
+    "name": "Character Micro Silk Compact Powder",
+    "category": "face-care",
+    "photos": [
+      "/assets/catalogue/character-micro-silk-compact-powder-1.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "character-black-out-concealer",
+    "name": "Character Black Out Concealer",
+    "category": "face-care",
+    "photos": [
+      "/assets/catalogue/character-black-out-concealer-1.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "lanell-hair-bonding-glue",
+    "name": "Lanell Hair Bonding Glue",
+    "category": "hair-care",
+    "photos": [
+      "/assets/catalogue/lanell-hair-bonding-glue-1.webp"
+    ],
+    "featured": false
+  }
+]
