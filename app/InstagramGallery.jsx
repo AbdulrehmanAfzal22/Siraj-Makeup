@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import HighlightLastWord from './HighlightLastWord';
 
 const posts = [
   { type: 'p', id: 'DhBKwHyGcJX', title: 'Flórucci Blusher & Contour Palette' },
@@ -96,7 +97,7 @@ export default function InstagramGallery() {
         opener.current?.focus();
       }}>
         <header className="dialog-header">
-          <h2 id="instagram-preview-title">{active?.type === 'reel' ? 'Instagram Reel' : 'Instagram Post'}</h2>
+          <h2 id="instagram-preview-title"><HighlightLastWord text={active?.type === 'reel' ? 'Instagram Reel' : 'Instagram Post'} /></h2>
           <form method="dialog"><button autoFocus className="icon-button" type="submit" aria-label="Close preview">×</button></form>
         </header>
         {active && <>

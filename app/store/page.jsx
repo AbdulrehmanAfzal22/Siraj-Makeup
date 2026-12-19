@@ -3,6 +3,7 @@
 import { useSyncExternalStore } from 'react';
 import { products } from '../catalogue';
 import { updateCart, useCart } from '../cart';
+import HighlightLastWord from '../HighlightLastWord';
 
 const unavailablePages = {
   '/login': ['Sign In', 'Customer accounts are unavailable in this preview.'],
@@ -40,7 +41,7 @@ export default function StorePage() {
 
   return <main className="listing-page" id="main">
     <div className="shell">
-      <div className="section-heading"><h1>{product ? product.name : title}</h1></div>
+      <div className="section-heading"><h1><HighlightLastWord text={product ? product.name : title} /></h1></div>
       {product ? <a className="button button-primary" href={`/products/${product.id}/`}>View Product</a>
         : notice ? <p>{notice}</p> : <Cart cart={cart} />}
       <p><a className="button button-outline" href="/shop/">Continue Shopping</a></p>

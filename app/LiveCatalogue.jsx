@@ -28,9 +28,16 @@ export function LiveCategoryTiles({ limit } = {}) {
 
 function GalleryItem({ product, duplicate = false }) {
   const cover = product.photos[0];
+  const categoryName = categoryOrder.find(category => category.slug === product.category)?.name ?? product.category;
   return <article className="gallery-item" aria-hidden={duplicate || undefined} data-repeat={duplicate || undefined}>
     <a className="gallery-trigger" href={`/products/${product.id}/`} tabIndex={duplicate ? -1 : undefined}>
-      <span className="gallery-photo"><img src={cover} alt="" loading="lazy" decoding="async" /></span>
+      <span className="gallery-photo">
+        <img src={cover} alt="" loading="lazy" decoding="async" />
+        <span className="gallery-category-detail" aria-hidden={duplicate || undefined}>
+          <span>{categoryName}</span>
+          {product.featured && <span>Featured</span>}
+        </span>
+      </span>
       <span className="gallery-name">{product.name}</span>
       <span className="gallery-price">Price to be confirmed</span>
     </a>

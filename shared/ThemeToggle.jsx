@@ -16,7 +16,7 @@ export function readGardenTheme() {
 function applyTheme(theme) {
   document.documentElement.dataset.theme = theme;
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.content = theme === 'dark' ? '#2d1d24' : '#fff7f4';
+  if (meta) meta.content = theme === 'dark' ? '#1B1216' : '#fff7f4';
 }
 
 export default function ThemeToggle() {

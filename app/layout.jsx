@@ -11,7 +11,7 @@ export const metadata = {
 
 export const viewport = { themeColor: '#fff7f9', colorScheme: 'light dark', viewportFit: 'cover' };
 
-const themeBootstrap = "(() => {\n  try {\n    const savedTheme = localStorage.getItem('siraj-makeup-theme');\n    if (savedTheme === 'dark' || savedTheme === 'light') {\n      document.documentElement.dataset.theme = savedTheme;\n    }\n  } catch {}\n})();";
+const themeBootstrap = "(() => {\n  try {\n    const savedTheme = localStorage.getItem('siraj-makeup-theme');\n    if (savedTheme === 'dark' || savedTheme === 'light') {\n      document.documentElement.dataset.theme = savedTheme;\n      if (savedTheme === 'dark') {\n        const themeColor = document.querySelector('meta[name=\"theme-color\"]');\n        if (themeColor) themeColor.content = '#1B1216';\n      }\n    }\n  } catch {}\n})();";
 
 export default function RootLayout({ children }) {
   return (

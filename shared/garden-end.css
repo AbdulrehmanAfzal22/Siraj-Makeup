@@ -1,12 +1,12 @@
 .garden-end {
   --end-ink: #2B1B22;
   --end-muted: #674653;
-  --end-brand: #9A2756;
+  --end-brand: #A52B37;
   --end-line: #C99A3B;
   --end-paper: #FFF7F9;
-  --end-rose: #f6b6ce;
+  --end-rose: #F3D9D4;
   --end-peach: #ffdfb9;
-  --end-card: linear-gradient(125deg, #fff8ee, #ffe2ec);
+  --end-card: linear-gradient(125deg, #fff8ee, #f8e3df);
   --end-studio: linear-gradient(112deg, var(--end-rose) 6%, var(--end-peach) 94%);
   --end-footer: linear-gradient(112deg, var(--end-peach) 6%, var(--end-rose) 94%);
   --end-wordmark: #542139;
@@ -18,15 +18,17 @@
 }
 
 [data-theme="dark"] .garden-end {
-  --end-ink: #fff2ed;
-  --end-muted: #e8cdd3;
-  --end-brand: #edbacb;
-  --end-line: #986779;
-  --end-paper: #392631;
-  --end-rose: #65243f;
-  --end-peach: #543523;
-  --end-card: linear-gradient(125deg, #432a21, #422134);
-  --end-wordmark: #ffe1bd;
+  --end-ink: #FAEEE9;
+  --end-muted: #CDB8B4;
+  --end-brand: #F4A9A3;
+  --end-line: #5C4636;
+  --end-paper: #241920;
+  --end-rose: #3A2229;
+  --end-peach: #2D2027;
+  --end-card: linear-gradient(#2F2128, #382830);
+  --end-studio: linear-gradient(112deg, #241920 6%, #3A2229 94%);
+  --end-footer: linear-gradient(112deg, #3A2229 6%, #241920 94%);
+  --end-wordmark: #F4C9C2;
 }
 
 .garden-end-inner {
@@ -60,10 +62,19 @@
   pointer-events: none;
   mask: var(--garden-wave-mask) top / 100% var(--garden-wave-height) no-repeat,
     linear-gradient(#000, #000) bottom / 100% calc(100% - var(--garden-wave-height) + 1px) no-repeat;
+  mask-size: 140% var(--garden-wave-height), 100% calc(100% - var(--garden-wave-height) + 1px);
+  mask-position: 0 0, 0 100%;
+  animation: garden-wave-drift 8s linear infinite alternate;
 }
 
-.garden-wave { background: linear-gradient(110deg, #C99A3B, #F8D7E3 49%, #C99A3B); }
+.garden-wave { background: linear-gradient(110deg, #C99A3B, var(--end-rose) 49%, #C99A3B); }
 .garden-wave::after { content: ''; top: 0.19rem; background: var(--garden-wave-fill); }
+[data-theme="dark"] .garden-wave { background: linear-gradient(110deg, var(--end-line), var(--end-rose) 49%, var(--end-line)); }
+
+@keyframes garden-wave-drift {
+  from { mask-position: 0 0, 0 100%; }
+  to { mask-position: 100% 0, 0 100%; }
+}
 
 .garden-studio-grid {
   display: grid;
@@ -86,7 +97,7 @@
   letter-spacing: -0.055em;
 }
 
-.garden-studio h2 em { display: block; color: var(--end-brand); font-weight: 400; }
+.garden-studio h2 em { display: block; width: fit-content; max-width: 100%; color: var(--end-brand); font-weight: 400; }
 .garden-end .garden-studio p:not(.garden-end-label) { margin: 0.65rem 0 0; color: var(--end-muted); }
 
 .garden-studio-card {
@@ -126,15 +137,15 @@
   justify-content: center;
   min-height: 44px;
   padding: 0.55rem 0.9rem;
-  border: 1px solid #E0457B;
+  border: 1px solid var(--button-red);
   border-radius: 3px;
-  color: #211019;
-  background: #E0457B;
+  color: #fff;
+  background: var(--button-red);
   font: 700 0.86rem/1.3 var(--end-body);
   text-decoration: none;
 }
 
-.garden-end .garden-end-action:hover { background: #9A2756; color: #FFF7F9; }
+.garden-end .garden-end-action:hover { background: color-mix(in srgb,var(--button-red) 82%, #000); color: #fff; }
 .garden-end .garden-end-action-outline { border-color: var(--end-line); color: var(--end-ink); background: var(--end-paper); }
 .garden-end .garden-end-action-outline:hover { background: var(--end-card); color: var(--end-brand); }
 .garden-end :focus-visible { outline: 2px solid var(--end-brand); outline-offset: 3px; }
@@ -153,8 +164,7 @@
   min-height: 44px;
   width: fit-content;
   color: var(--end-ink);
-  text-decoration: underline;
-  text-underline-offset: 0.22em;
+  text-decoration: none;
 }
 
 .garden-footer a:hover { color: var(--end-brand); }
@@ -174,7 +184,7 @@
   --wordmark-size: min(16.9vw, 18rem);
   display: flex;
   justify-content: center;
-  height: calc(var(--wordmark-size) * 0.51);
+  height: calc(var(--wordmark-size) * 0.68);
   margin-top: clamp(0.8rem, 2vw, 2rem);
   overflow: hidden;
   color: var(--end-wordmark);
@@ -182,8 +192,6 @@
   letter-spacing: -0.075em;
   white-space: nowrap;
 }
-.garden-footer-wordmark em { color: var(--end-brand); }
-
 @media (max-width: 650px) {
   .garden-studio-grid { grid-template-columns: 1fr; }
   .garden-footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -191,3 +199,8 @@
 }
 
 .garden-end .garden-end-action:disabled { opacity: 0.65; cursor: default; }
+
+@media (prefers-reduced-motion: reduce) {
+  .garden-wave,
+  .garden-wave::after { animation: none; }
+}

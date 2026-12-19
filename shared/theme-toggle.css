@@ -11,6 +11,6 @@
   color: #45282d;
 }
 
-.garden-theme-toggle:hover { background: #f7e1e6; }
+.garden-theme-toggle:hover { background: var(--canvas); }
 [data-theme="dark"] .garden-theme-toggle { color: #fff2ed; }
-[data-theme="dark"] .garden-theme-toggle:hover { background: #593947; }
+[data-theme="dark"] .garden-theme-toggle:hover { background: var(--surface); }

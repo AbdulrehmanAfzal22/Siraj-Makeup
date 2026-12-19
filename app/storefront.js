@@ -32,7 +32,7 @@ export function initializeStorefront() {
 
   if (window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
     const entrances = document.querySelectorAll(
-      '.section-heading, .discovery-filters, .social-rail, .section-wave',
+      '.section-heading, .discovery-filters, .social-rail, .section-wave, .category-tile, .gallery-item:not([data-repeat]), .garden-studio-card',
     );
     const entranceObserver = new IntersectionObserver((entries, observer) => {
       for (const entry of entries) {

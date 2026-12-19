@@ -3,17 +3,11 @@ import { LiveCategoryTiles, LiveProductGallery, LiveShopPreview } from './LiveCa
 
 function Hero() {
   return (
-    <section className="hero" aria-labelledby="hero-title">
-      <div className="hero-visual">
-        <img className="hero-image" src="/assets/theme/siraj-hero.webp" alt="Illustrated portrait of Siraj with amber glasses" width="1024" height="1024" fetchPriority="high" />
-      </div>
-      <div className="hero-copy">
-        <p className="hero-kicker" data-hero-intro>Cosmetics & beauty</p>
-        <h1 id="hero-title" data-hero-intro>Siraj<br /> <em>Makeup</em></h1>
-        <p className="hero-description" data-hero-intro>Explore makeup and beauty essentials for your daily routine.</p>
-        <div className="actions hero-actions" data-hero-intro>
-          <a className="button button-primary" href="#collections">Explore categories</a>
-        </div>
+    <section className="hero hero-promo" aria-label="Flórucci lipstick">
+      <img className="hero-promo-image" src="/assets/image.png" alt="Flórucci lipstick products against a dramatic red backdrop" width="1365" height="768" fetchPriority="high" />
+      <div className="hero-promo-actions">
+        <a className="hero-promo-cta" href="/products/florucci-liquid-lipstick/">Shop Now</a>
+        <a className="hero-promo-cta hero-promo-cta-secondary" href="/collections/lip-care/">Explore Lip Care</a>
       </div>
     </section>
   );

@@ -10,8 +10,8 @@
   text-decoration: none;
 }
 
-.garden-cart-shortcut:hover { background: #F8D7E3; }
-[data-theme="dark"] .garden-cart-shortcut:hover { background: #593947; }
+.garden-cart-shortcut:hover { background: var(--canvas); }
+[data-theme="dark"] .garden-cart-shortcut:hover { background: var(--surface); }
 .garden-cart-count {
   position: absolute;
   inset: 0 0 auto auto;
@@ -21,7 +21,7 @@
   height: 1.15rem;
   padding-inline: 0.2rem;
   border-radius: 1rem;
-  background: #E0457B;
-  color: #211019;
+  background: var(--button-red);
+  color: #fff;
   font: 700 0.68rem/1 system-ui, sans-serif;
 }

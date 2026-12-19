@@ -7,7 +7,7 @@ export default function GardenEnd() {
       <div className="garden-end-inner garden-studio-grid">
         <div>
           <p className="garden-end-label">Studio notes</p>
-          <h2 id="garden-newsletter-title">A little more <em>Siraj Makeup</em></h2>
+          <h2 id="garden-newsletter-title">A little more Siraj <em>Makeup</em></h2>
           <p>Get emails about new arrivals from Siraj Makeup.</p>
           <form className="garden-subscribe">
             <label htmlFor="garden-newsletter-email">Email address</label>
@@ -19,7 +19,7 @@ export default function GardenEnd() {
           </form>
         </div>
         <div className="garden-studio-card">
-          <h3>Find us on Instagram</h3>
+          <h3>Find us on <em>Instagram</em></h3>
           <p>Follow @siraj.makeup for product looks and updates.</p>
           <div className="garden-studio-links">
             <a className="garden-end-action" href="https://www.instagram.com/siraj.makeup/" target="_blank" rel="noopener noreferrer">Follow on Instagram</a>
@@ -35,13 +35,13 @@ export default function GardenEnd() {
           <img src="/assets/siraj-makeup-wordmark.webp" alt="" width="720" height="304" />
         </a>
         <nav aria-label="Footer shop navigation">
-          <h2 className="garden-end-label">Explore</h2>
+          <h2 className="garden-end-label"><em>Explore</em></h2>
           <a href="/shop/">Shop all</a>
           <a href="/collections/featured/">Featured Pieces</a>
           <a href="/collections/best-sellers/">Best Sellers</a>
         </nav>
         <nav aria-label="Footer studio navigation">
-          <h2 className="garden-end-label">The studio</h2>
+          <h2 className="garden-end-label">The <em>studio</em></h2>
           <a href="/#newsletter">Studio notes</a>
           <a href="/#gallery">Instagram</a>
           <a href="/store/#/track-order">Track an Order</a>

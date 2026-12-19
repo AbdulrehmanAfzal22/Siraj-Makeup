@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 import { categories, products } from '../../catalogue';
 import AddToCart from '../../AddToCart';
+import HighlightLastWord from '../../HighlightLastWord';
 
 export const dynamicParams = false;
 
@@ -30,7 +31,7 @@ export default async function ProductPage({ params }) {
       <div className="shell product-page">
         <div className="product-page-copy">
           <a className="product-category" href={categoryUrl}>{category.name}</a>
-          <h1>{product.name}</h1>
+          <h1><HighlightLastWord text={product.name} /></h1>
           <p>Preview item · Price to be confirmed</p>
           <div className="actions">
             <AddToCart productId={product.id} />
