@@ -1,0 +1,16 @@
+.garden-theme-toggle {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #45282d;
+}
+
+.garden-theme-toggle:hover { background: var(--canvas); }
+[data-theme="dark"] .garden-theme-toggle { color: #fff2ed; }
+[data-theme="dark"] .garden-theme-toggle:hover { background: var(--surface); }

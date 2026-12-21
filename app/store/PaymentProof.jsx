@@ -1,0 +1,14 @@
+'use client';
+import {useState,useEffect} from 'react';
+import {supabase} from '../backend';
+import {useData} from '../DataProvider';
+import {useI18n} from '../i18n';
+import {omr} from '../delivery';
+export default function PaymentProof({order}){
+ const {session}=useData(),{locale}=useI18n(),tr=(en,ar,ml)=>locale==='ar'?ar:locale==='ml'?ml:en;const [accounts,setAccounts]=useState([]),[proofs,setProofs]=useState([]),[busy,setBusy]=useState(false),[msg,setMsg]=useState('');
+ const eligible=['confirmed','processing','shipped','completed'].includes(order.status);
+ useEffect(()=>{if(!eligible)return;supabase.from('siraj_payment_accounts').select('*').eq('active',true).then(({data})=>setAccounts(data||[]));supabase.from('siraj_payment_proofs').select('id,created_at').eq('order_id',order.id).then(({data})=>setProofs(data||[]))},[order.id,eligible]);
+ if(!eligible)return null;
+ async function upload(e){const f=e.target.files[0];if(!f)return;if(!['image/png','image/jpeg','image/webp'].includes(f.type)||f.size>10485760){setMsg(tr('Choose a PNG, JPG or WebP under 10 MB.','اختر صورة أقل من 10 ميجابايت.','10 MB-യിൽ താഴെയുള്ള ചിത്രം തിരഞ്ഞെടുക്കുക.'));return}setBusy(true);const path=session.user.id+'/'+order.id+'/'+crypto.randomUUID()+'-'+f.name.replace(/[^a-z0-9.-]/gi,'_');let r=await supabase.storage.from('siraj-payment-proofs').upload(path,f);if(!r.error)r=await supabase.from('siraj_payment_proofs').insert({order_id:order.id,object_path:path});setBusy(false);if(r.error)setMsg(r.error.message);else{setProofs(p=>[...p,{id:path}]);setMsg(tr('Payment proof received for review.','تم استلام إثبات الدفع للمراجعة.','പേയ്മെന്റ് തെളിവ് പരിശോധനയ്ക്കായി ലഭിച്ചു.'))}}
+ return <section className="siraj-payment-proof">{accounts.length>0&&<><h4>{tr('Payment instructions','تعليمات الدفع','പേയ്മെന്റ് നിർദ്ദേശങ്ങൾ')}</h4><p>{tr('Transfer only the amount confirmed by Siraj Makeup.','حوّل فقط المبلغ المؤكد من سراج ميك أب.','സിറാജ് സ്ഥിരീകരിച്ച തുക മാത്രം അയയ്ക്കുക.')}</p>{order.total_omr!=null&&<p><strong>{tr('Order total including delivery','إجمالي الطلب شاملاً التوصيل','ഡെലിവറി ഉൾപ്പെടെ ഓർഡർ മൊത്തം')}: {omr(order.total_omr)}</strong></p>}{order.total_omr==null&&order.delivery_fee_omr!=null&&<p>{tr('Delivery fee included in final quote','رسوم التوصيل ضمن السعر النهائي','അന്തിമ തുകയിൽ ഡെലിവറി നിരക്ക്')}: {omr(order.delivery_fee_omr)}</p>}{accounts.map(a=><div key={a.id}><strong>{a.name} · {a.method}</strong><p>{a.holder}<br/>{a.account_details}</p></div>)}</>}<label>{tr('Upload payment proof','تحميل إثبات الدفع','പേയ്മെന്റ് തെളിവ് അപ്‌ലോഡ് ചെയ്യുക')}<input type="file" accept="image/png,image/jpeg,image/webp" disabled={busy} onChange={upload}/></label>{proofs.length>0&&<small>{proofs.length} {tr('proof(s) uploaded','إثباتات تم تحميلها','തെളിവുകൾ അപ്‌ലോഡ് ചെയ്തു')}</small>}<p role="status">{msg}</p></section>
+}

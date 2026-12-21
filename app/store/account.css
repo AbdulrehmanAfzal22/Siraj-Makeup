@@ -1,0 +1,56 @@
+.siraj-auth-page,.siraj-account-page{background:var(--paper);padding:clamp(1.8rem,5vw,5rem) 1.2rem;color:var(--ink);min-height:70vh}
+.siraj-auth-frame{display:grid;grid-template-columns:1.06fr 1fr;max-width:1160px;margin:auto;min-height:650px;border:1px solid color-mix(in srgb,var(--line) 50%,transparent);border-radius:32px;overflow:hidden;box-shadow:0 22px 65px #39111816;background:var(--surface);animation:siraj-enter .65s cubic-bezier(.22,.68,.17,1) backwards}
+.siraj-auth-art{position:relative;overflow:hidden;background:#46101c;color:#fff7ef;min-height:640px;isolation:isolate}
+.siraj-auth-hero{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:48% 40%;animation:siraj-image 17s ease-in-out infinite alternate}
+.siraj-auth-gradient{position:absolute;inset:0;background:linear-gradient(180deg,#28091491 0%,#28091400 37%,#26091290 66%,#260912fa 100%)}
+.siraj-auth-brand{position:absolute;top:32px;inset-inline-start:34px;display:flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.17em;font-weight:800}
+.siraj-auth-brand img{width:46px;height:46px;object-fit:contain;background:#fff8f5;border-radius:50%;padding:4px}
+.siraj-auth-art-copy{position:absolute;inset-inline:38px;bottom:42px;animation:siraj-enter 1s .18s backwards}
+.siraj-auth-art-copy p{font-size:15px;color:#f6d8c8;margin:0 0 .8rem}
+.siraj-auth-art-copy h2{font-size:clamp(2.7rem,5.4vw,5.5rem);line-height:1.02;color:#fff8ef;font-family:var(--display);font-weight:400;margin:0 0 1.5rem;letter-spacing:-.04em}
+.siraj-auth-art-copy em{color:#eacb8d;display:block}
+.siraj-auth-art-copy a{color:#fff4e7;text-decoration:none;border-bottom:1px solid #eacb8d;padding-bottom:4px;display:inline-block}
+.siraj-auth-form-side{display:flex;align-items:center;justify-content:center;padding:clamp(1.4rem,4vw,4rem)}
+.siraj-auth-inner{max-width:410px;width:100%;animation:siraj-enter .4s ease-out backwards}
+.siraj-auth-tabs{display:flex;justify-content:stretch;border:1px solid color-mix(in srgb,var(--line) 38%,transparent);background:color-mix(in srgb,var(--canvas) 24%,var(--surface));border-radius:999px;padding:5px;margin-bottom:2.1rem;gap:5px}
+.siraj-auth-tabs button{font:600 14px var(--body);flex:1;padding:12px 9px;border:0;background:transparent;color:var(--muted);border-radius:999px;cursor:pointer;transition:background .25s,color .25s}
+.siraj-auth-tabs button[aria-pressed=true]{background:var(--surface);color:var(--brand);box-shadow:0 2px 12px #47121e14}
+.siraj-auth-inner h1{font:400 clamp(2.2rem,4vw,3.65rem)/1.05 var(--display);letter-spacing:-.04em;margin:0 0 .7rem;color:var(--ink)}
+.siraj-auth-intro{font-size:16px;color:var(--muted);line-height:1.55;margin:0 0 1.75rem}
+.siraj-account-form{display:grid;gap:1rem}
+.siraj-account-form label{display:grid;gap:8px;font-size:14px;font-weight:650}
+.siraj-account-form input{min-width:0;width:100%;padding:14px 15px;border:1px solid color-mix(in srgb,var(--line) 46%,transparent);border-radius:12px;outline:none;background:color-mix(in srgb,var(--paper) 88%,var(--canvas));color:var(--ink);font:inherit;min-height:50px;transition:border-color .2s,box-shadow .2s}
+.siraj-account-form input:focus{border-color:var(--brand);box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 14%,transparent)}
+.siraj-account-form input[readonly]{opacity:.7}
+.siraj-password-wrap{position:relative;display:block}.siraj-password-wrap input{padding-inline-end:75px}.siraj-password-wrap button{position:absolute;inset-inline-end:12px;top:50%;transform:translateY(-50%);color:var(--brand);font:600 13px var(--body);background:none;border:0;cursor:pointer;padding:7px}
+.siraj-main-button{display:inline-flex;justify-content:center;align-items:center;min-height:49px;padding:13px 23px;border:1px solid transparent;text-decoration:none;border-radius:12px;background:linear-gradient(120deg,#952737,#611420);color:#fff9f4!important;font:650 15px var(--body);cursor:pointer;transition:transform .22s,box-shadow .22s,filter .2s;text-align:center}
+.siraj-main-button:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 8px 22px #771f3355;filter:brightness(1.08)}.siraj-main-button:disabled{opacity:.55;cursor:not-allowed}
+.siraj-text-link{border:0;background:transparent;color:var(--brand);font:600 14px var(--body);cursor:pointer;padding:5px 0;text-decoration:underline;text-underline-offset:4px}
+.siraj-forgot{justify-self:end;margin-top:-6px}.siraj-notice{font-size:14px;padding:13px;border-radius:10px;margin:0;line-height:1.5}.siraj-notice.is-error{background:#a52b3717;border:1px solid #a52b3755}.siraj-notice.is-success{background:#397e4e18;border:1px solid #397e4e55}
+.siraj-auth-footer{color:var(--muted);font-size:14px;margin-top:1.6rem}.siraj-auth-footer a{color:var(--brand);font-weight:600}
+.siraj-account-shell{max-width:1200px;margin:auto}
+.siraj-account-hero{position:relative;overflow:hidden;display:flex;gap:1.5rem;align-items:center;background:radial-gradient(ellipse at 85% 15%,#a94150,#671c2a 58%,#40131d);color:#fff8ef;padding:clamp(1.5rem,4vw,3rem);border-radius:25px;margin-bottom:1.5rem;animation:siraj-enter .6s backwards}
+.siraj-avatar{flex-shrink:0;background:#fff8ef22;border:1px solid #f0cfa882;color:#ffe7b7;display:grid;place-items:center;width:80px;height:80px;border-radius:50%;font:400 2.4rem var(--display)}
+.siraj-account-hero h1{font:400 clamp(2rem,4vw,3.7rem)/1.12 var(--display);color:#fff8ef;margin:.25rem 0;overflow-wrap:anywhere}
+.siraj-account-hero h1 em{color:#eacb8d}.siraj-account-hero p{margin:0;font-size:14px;color:#f3d7c7}.siraj-account-hero span{font-size:14px;overflow-wrap:anywhere}
+.siraj-admin-link{margin-inline-start:auto;white-space:nowrap;color:#fff8ef!important;border:1px solid #ecd6b888;border-radius:10px;text-decoration:none;padding:12px 17px;font-weight:650;font-size:14px}
+.siraj-account-layout{display:grid;grid-template-columns:235px minmax(0,1fr);gap:1.6rem;align-items:start}
+.siraj-account-nav{border-radius:18px;border:1px solid color-mix(in srgb,var(--line) 35%,transparent);background:var(--surface);padding:12px;position:sticky;top:15px;animation:siraj-enter .6s .06s backwards}
+.siraj-account-nav nav{display:grid;gap:5px}.siraj-account-nav a,.siraj-account-nav button{display:flex;gap:12px;align-items:center;text-align:start;padding:13px 12px;border:0;background:none;color:var(--muted);border-radius:10px;font:600 14px var(--body);text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.siraj-account-nav span{font-size:19px;display:inline-grid;width:25px;place-items:center}.siraj-account-nav .is-current,.siraj-account-nav button:hover,.siraj-account-nav a:hover{background:color-mix(in srgb,var(--brand) 9%,var(--surface));color:var(--brand)}
+.siraj-account-content{min-width:0;animation:siraj-enter .38s backwards}.siraj-account-content h2{font:400 2.25rem var(--display);margin:.15rem 0 1.1rem;color:var(--ink)}
+.siraj-account-content h3{font:400 1.45rem var(--display);margin:0 0 .65rem;color:var(--ink)}
+.siraj-account-card{border:1px solid color-mix(in srgb,var(--line) 37%,transparent);border-radius:18px;background:var(--surface);padding:clamp(1.2rem,3vw,1.8rem);margin-bottom:1rem;min-width:0}
+.siraj-account-card p{line-height:1.6;color:var(--muted);margin:.45rem 0 1rem}
+.siraj-account-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-bottom:1rem}.siraj-account-stats button{background:var(--surface);color:var(--ink);border:1px solid color-mix(in srgb,var(--line) 37%,transparent);border-radius:16px;padding:1.3rem;text-align:start;cursor:pointer;transition:transform .2s,border .2s}.siraj-account-stats button:hover{transform:translateY(-3px);border-color:var(--brand)}
+.siraj-account-stats strong{font:400 2.2rem var(--display);color:var(--brand);display:block}.siraj-account-stats span{font-size:14px;color:var(--muted)}
+.siraj-recent{display:grid;grid-template-columns:1.3fr 1fr;gap:1rem;align-items:center}.siraj-recent img{width:100%;height:175px;object-fit:cover;border-radius:12px}
+.siraj-address-grid,.siraj-wish-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.siraj-address h3{margin-top:.5rem}.siraj-address div{display:flex;gap:1.2rem}.siraj-address-form{margin-top:1rem;grid-template-columns:repeat(2,minmax(0,1fr))}.siraj-address-form label:nth-child(3),.siraj-form-actions{grid-column:1/-1}.siraj-form-actions{display:flex;align-items:center;gap:1.25rem}
+.siraj-order-card div{display:flex;justify-content:space-between;gap:1rem;align-items:center}.siraj-order-card div span{background:color-mix(in srgb,var(--brand) 12%,var(--surface));padding:6px 10px;border-radius:99px;font-size:13px;color:var(--brand)}
+.siraj-wish-grid img{width:100%;height:180px;object-fit:contain;background:#fff;border-radius:10px;margin-bottom:.7rem}.siraj-wish-grid a{color:var(--ink);text-decoration:none}.siraj-wish-grid button{margin:4px;}
+@keyframes siraj-enter{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}@keyframes siraj-image{from{transform:scale(1.015)}to{transform:scale(1.09)}}
+@media(max-width:820px){.siraj-auth-frame{grid-template-columns:1fr;max-width:550px;min-height:0}.siraj-auth-art{min-height:280px}.siraj-auth-brand{top:18px;inset-inline-start:22px}.siraj-auth-art-copy{inset-inline:24px;bottom:24px}.siraj-auth-art-copy h2{font-size:2.6rem;margin-bottom:.7rem}.siraj-auth-art-copy p{font-size:13px}.siraj-auth-form-side{padding:1.7rem}.siraj-account-layout{grid-template-columns:1fr}.siraj-account-nav{position:static;overflow:auto}.siraj-account-nav nav{display:flex;white-space:nowrap}.siraj-account-nav a,.siraj-account-nav button{flex-shrink:0}.siraj-account-hero{flex-wrap:wrap}.siraj-admin-link{margin-inline-start:0}.siraj-avatar{width:60px;height:60px;font-size:1.8rem}}
+@media(max-width:520px){.siraj-auth-page,.siraj-account-page{padding:1rem .8rem}.siraj-auth-frame{border-radius:22px}.siraj-auth-art{min-height:230px}.siraj-auth-form-side{padding:1.4rem 1rem}.siraj-account-stats{gap:.5rem}.siraj-account-stats button{padding:12px 8px}.siraj-account-stats strong{font-size:1.8rem}.siraj-account-stats span{font-size:12px}.siraj-recent,.siraj-address-grid,.siraj-address-form,.siraj-wish-grid{grid-template-columns:1fr}.siraj-account-hero{gap:.7rem}.siraj-account-hero h1{font-size:1.9rem}}
+@media(prefers-reduced-motion:reduce){.siraj-auth-frame,.siraj-auth-hero,.siraj-auth-inner,.siraj-auth-art-copy,.siraj-account-hero,.siraj-account-nav,.siraj-account-content{animation:none!important}.siraj-account-stats button,.siraj-main-button{transition:none}}
+/* Preserve gold emphasis on the dark campaign panel in every language. */
+html:is([lang="ar"],[lang="ml"]) .siraj-auth-art-copy h2 em,html:is([lang="ar"],[lang="ml"]) .siraj-account-hero h1 em{color:#eacb8d}

@@ -1,0 +1,27 @@
+.garden-cart-shortcut {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: inherit;
+  text-decoration: none;
+}
+
+.garden-cart-shortcut:hover { background: var(--canvas); }
+[data-theme="dark"] .garden-cart-shortcut:hover { background: var(--surface); }
+.garden-cart-count {
+  position: absolute;
+  inset: 0 0 auto auto;
+  display: grid;
+  place-items: center;
+  min-width: 1.15rem;
+  height: 1.15rem;
+  padding-inline: 0.2rem;
+  border-radius: 1rem;
+  background: var(--button-red);
+  color: #fff;
+  font: 700 0.68rem/1 system-ui, sans-serif;
+}
