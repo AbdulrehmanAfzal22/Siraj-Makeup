@@ -54,3 +54,14 @@
 @media(prefers-reduced-motion:reduce){.siraj-auth-frame,.siraj-auth-hero,.siraj-auth-inner,.siraj-auth-art-copy,.siraj-account-hero,.siraj-account-nav,.siraj-account-content{animation:none!important}.siraj-account-stats button,.siraj-main-button{transition:none}}
 /* Preserve gold emphasis on the dark campaign panel in every language. */
 html:is([lang="ar"],[lang="ml"]) .siraj-auth-art-copy h2 em,html:is([lang="ar"],[lang="ml"]) .siraj-account-hero h1 em{color:#eacb8d}
+
+.siraj-account-stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+.siraj-account-form select{min-height:50px;width:100%;min-width:0;border:1px solid color-mix(in srgb,var(--line) 46%,transparent);border-radius:12px;background:var(--paper);color:var(--ink);padding:12px;font:inherit}
+.loyalty-account{display:grid;gap:1rem}
+.loyalty-balance{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap;padding:clamp(1.2rem,4vw,2.4rem);border-radius:20px;background:linear-gradient(125deg,#781a36,#b12d46 58%,#ce705f);color:#fff8ed;box-shadow:0 12px 30px #7b19312b}
+.loyalty-balance p{margin:0;font-size:.95rem;color:inherit}.loyalty-balance strong{display:block;font:500 clamp(2.9rem,6vw,4.8rem)/1.1 var(--display)}.loyalty-balance span{display:block;margin:.2rem 0 .7rem}
+.loyalty-coin{display:grid;place-items:center;width:78px;height:78px;border-radius:50%;background:linear-gradient(145deg,#fff0b8,#c8872b);color:#773b15;font-size:2.6rem;border:4px double #fff4cb;box-shadow:0 5px 15px #48122b55;flex:none}
+.loyalty-shop{margin-inline-start:auto;color:#63213a;background:#fff4e2;text-decoration:none;padding:.85rem 1.15rem;border-radius:10px;font-weight:700;text-align:center}
+.loyalty-how{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.loyalty-how h3,.loyalty-how>p{grid-column:1/-1}.loyalty-how>div{padding:1rem;border:1px solid var(--line);border-radius:12px}.loyalty-how strong{font-size:1.8rem;color:var(--brand)}.loyalty-how p{margin:.3rem 0 0}
+.loyalty-activity{list-style:none;margin:0;padding:0}.loyalty-activity li{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0;border-bottom:1px solid var(--line)}.loyalty-activity small{display:block;color:var(--muted)}.loyalty-activity b{font-size:1.2rem}.loyalty-activity .credit{color:#258554}.loyalty-activity .debit{color:var(--brand)}
+@media(max-width:700px){.siraj-account-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.loyalty-how{grid-template-columns:1fr}.loyalty-shop{width:100%;margin:0}.loyalty-coin{width:58px;height:58px;font-size:1.8rem}}

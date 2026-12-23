@@ -17,6 +17,7 @@ export function DataProvider({children}){
  return <DataContext.Provider value={{products,categories,filter,session,admin,authReady,refresh,ready,error,settings}}>{children}</DataContext.Provider>
 }
 export function useData(){return useContext(DataContext)}
-export function productHref(id){return '/store/#/product/'+encodeURIComponent(id)}
+const staticProductIds=new Set(initialProducts.map(p=>p.id));
+export function productHref(id){const slug=encodeURIComponent(id);return staticProductIds.has(id)?'/products/'+slug+'/':'/store/#/product/'+slug}
 export function categoryHref(slug){return '/store/#/category/'+encodeURIComponent(slug)}
 export function displayPrice(p,t){return p.price===null||p.price===undefined||!p.currency?t('priceToConfirm'):`${p.currency} ${Number(p.price).toFixed(p.currency==='OMR'?3:2)}`}

@@ -1,0 +1,4 @@
+Siraj Makeup version 15
+Editable Next.js source, images, lockfile and Supabase migration scripts.
+Run npm ci, then npm run dev or npm run build.
+The source uses the existing project public browser configuration; no customer records or secret credentials are bundled. The live database and remotely uploaded media are not backed up in this ZIP. Do not run database migrations again against the existing project unless necessary.

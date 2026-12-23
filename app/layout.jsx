@@ -4,6 +4,7 @@ import StorefrontRuntime from './StorefrontRuntime';
 import { Header } from './StorefrontComponents';
 import GardenEnd from '../shared/GardenEnd';
 import { LanguageProvider } from './i18n';
+import WelcomeLoyalty from './LoyaltyPrompt';
 import LocalizedSkipLink from './LocalizedSkipLink';
 
 export const metadata = {
@@ -36,6 +37,7 @@ export default function RootLayout({ children }) {
           <Header />
           {children}
           <GardenEnd />
+          <WelcomeLoyalty />
         </DataProvider></LanguageProvider>
         <StorefrontRuntime />
       </body>
